@@ -1,0 +1,19 @@
+# Raw source data - download separately, see README
+data/raw/*
+!data/raw/.gitkeep
+
+# Oracle / SQL Developer temp and log files
+*.log
+*.bad
+*.dsc
+
+# Power BI temporary files
+*.pbix.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets - never commit passwords
+.env
