@@ -1,0 +1,15 @@
+OPTIONS ( SKIP = 1 )
+LOAD DATA 
+INFILE 'E:\Project-Fulltime\Banking_DW\Data\Raw\card.csv' 
+BADFILE 'E:\Project-Fulltime\Banking_DW\Data\Raw\card.bad'
+APPEND INTO TABLE ZKHU6DD.STG_CARD 
+FIELDS TERMINATED BY ';' 
+OPTIONALLY ENCLOSED BY '"' 
+TRAILING NULLCOLS 
+(
+CARD_ID,
+DISP_ID,
+CARD_TYPE,
+ISSUED
+)
+
